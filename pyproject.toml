@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desktop-provision"
+version = "0.1.0"
+description = "Reusable X11, Sunshine, and Tailscale desktop workload for GPU Lease"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "AGPL-3.0-only"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["desktop_provision*"]
+
+[tool.setuptools.package-data]
+desktop_provision = ["deploy/desktop/*"]
