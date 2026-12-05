@@ -22,7 +22,7 @@ pip install -e ../gpu-lease
 pip install -e .
 ```
 
-The app catalog lives in a separate repository (`gpu-lease-apps`).
+The app catalog lives in a separate repository (`desktop-app-recipes`).
 
 ## Bootstrap contract
 
